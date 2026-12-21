@@ -1,37 +1,35 @@
-## Hey, I'm Jayanng
+# JAYANNG
 
-Solo builder at the intersection of AI agents, crypto products, and product engineering. I design, build, and ship products end to end: wallets, trading infrastructure, and agent tooling. I care about honest state, clean UX, and code that proves itself.
+I build agent payments, Bitcoin custody, and onchain markets, mostly in the open.
 
-**Wins**
+[![Portfolio](https://img.shields.io/badge/Portfolio-jayanng--portfolio.vercel.app-000000?style=flat)](https://jayanng-portfolio.vercel.app)
+[![X](https://img.shields.io/badge/X-%40JohnsonEnyenih2-000000?style=flat&logo=x&logoColor=white)](https://x.com/JohnsonEnyenih2)
+[![Email](https://img.shields.io/badge/Email-jayanng300%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jayanng300@gmail.com)
 
-- Built and shipped three products live: **ripcord**, **chogpool**, **baserate**
-- Contributing to **neatroots** (agent-run observability): bug fixes and a shipped OpenHarness integration
+Currently working on: Pocket Network services and quests, Telegraph Season II Part 2, ambassador work for GMI Cloud.
 
-**Featured Projects**
+## Results
 
-### [ripcord](https://github.com/Jayanng/ripcord) — Wallet for the Tachi L2 on Bitcoin
-Vaults, transfers, exits, and signet support. TypeScript, 500+ automated tests, honest failure states.
+| | Program | Result |
+| --- | --- | --- |
+| 🥇 | OP_FREEDOM, Tachi | Won with [Ripcord](https://github.com/Jayanng/ripcord), a self-custodial Bitcoin vault wallet with a unilateral exit back to L1. Live on regtest and signet, not mainnet custody. Public announcement pending at last check. [live](https://ripcord-wallet.vercel.app) |
+| 🥇 | OP_FREEDOM Round 1, Tachi | Won with [Sats402](https://github.com/Johnenyen/Sats402). Agents pay for live data and inference in native sats, payment is the credential, no account and no API key. [live](https://sats402.vercel.app) |
+| 🥇 | Injective Global Cup | Won with [Kickoff Protocol](https://github.com/Jayanng/scourge), an autonomous agent swarm that creates, resolves, and trades World Cup micro-markets on Injective, agents paying each other in USDC over x402. |
+| 🥇 | MIDL | Won with [Soul Hub](https://github.com/Jayanng/vibe-hub), onchain reputation on Bitcoin Layer 1. Soulbound badges tied to a Bitcoin wallet, earned from real activity, cannot be sold. |
+| 🥇 | Pocket Network | Won with [PocketAgent](https://github.com/Jayanng/PocketAgent). AI agents operate across 52 blockchains in natural language through Pocket decentralized RPC, 51 MCP tools, spending caps on every write. |
 
-### [baserate](https://github.com/Jayanng/baserate) — Pre-trade stress desk for tokenized real-world assets
-Full-history regime matching, live counterfactuals, and a scorecard that grades every issued stress report. Read-only, no keys, human decides.
+## Merged open source
 
-### [tracezeta](https://github.com/Jayanng/tracezeta) — The agent team that finds why other agents failed
-Finds the cause, fixes it, and proves the fix. neatHack 2026.
+- [pipecat-ai/docs #1862](https://github.com/pipecat-ai/docs/pull/1862): GMI Cloud LLM community integration, in the official Pipecat docs.
+- [pipecat-ai/docs #1799](https://github.com/pipecat-ai/docs/pull/1799): GMI Cloud TTS community integration, in the official Pipecat docs.
+- [pokt-network/igniter #406](https://github.com/pokt-network/igniter/pull/406): import submit assigned every staked supplier instead of the agreed list, overwriting rev-share and rewards settings. Fixed with guards and a same-delegator retry path.
+- [neatlogs/neatroots #202](https://github.com/neatlogs/neatroots/pull/202): find the TOML entry however it is spelled, never read string content as a table.
 
-**Tech Stack**
+## Writing
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![Bitcoin](https://img.shields.io/badge/-Bitcoin-F7931A?style=flat&logo=bitcoin&logoColor=white)
+- [Give your AI research agent a literature search brain with Pocket](https://dev.to/jayanng_2c2ba6e66ded516c7/give-your-ai-research-agent-a-literature-search-brain-187l)
+- [Read a Pocket relay: what the response proves](https://dev.to/jayanng_2c2ba6e66ded516c7/read-a-pocket-relay-what-the-response-proves-2l14)
+- [Cross-check a Pocket relay: prove it yourself](https://dev.to/jayanng_2c2ba6e66ded516c7/cross-check-a-pocket-relay-prove-it-yourself-1ndp)
+- [Build a monitor that watches a gateway](https://dev.to/jayanng_2c2ba6e66ded516c7/build-a-monitor-that-watches-a-gateway-43nc)
 
-**Contact**
-
-- Email: [johnenyenihi2017@gmail.com](mailto:johnenyenihi2017@gmail.com)
-- X: [@JohnsonEnyenih2](https://x.com/JohnsonEnyenih2)
-
-> Ship real things. Honest state always.
+TypeScript · React · Node.js · Python · Rust · Bitcoin · x402 · MCP · Vercel
