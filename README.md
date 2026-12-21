@@ -33,3 +33,9 @@ Currently working on: Pocket Network services and quests, Telegraph Season II Pa
 - [Build a monitor that watches a gateway](https://dev.to/jayanng_2c2ba6e66ded516c7/build-a-monitor-that-watches-a-gateway-43nc)
 
 TypeScript · React · Node.js · Python · Rust · Bitcoin · x402 · MCP · Vercel
+
+## Contact
+
+**Got something that needs to ship? Talk to me.**
+
+Hackathons, ambassador work, or a team that needs a builder who ships. Email is fastest: [jayanng300@gmail.com](mailto:jayanng300@gmail.com)
