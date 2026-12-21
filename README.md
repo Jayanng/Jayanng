@@ -1,6 +1,6 @@
 # JAYANNG
 
-I build agent payments, Bitcoin custody, and onchain markets, mostly in the open.
+I build and ship, mostly in the open. Give me a hard problem and a deadline.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jayanng--portfolio.vercel.app-000000?style=flat)](https://jayanng-portfolio.vercel.app)
 [![X](https://img.shields.io/badge/X-%40JohnsonEnyenih2-000000?style=flat&logo=x&logoColor=white)](https://x.com/JohnsonEnyenih2)
