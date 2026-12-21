@@ -6,7 +6,7 @@ I build and ship, mostly in the open. Give me a hard problem and a deadline.
 [![X](https://img.shields.io/badge/X-%40JohnsonEnyenih2-000000?style=flat&logo=x&logoColor=white)](https://x.com/JohnsonEnyenih2)
 [![Email](https://img.shields.io/badge/Email-jayanng300%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jayanng300@gmail.com)
 
-Currently working on: Pocket Network services and quests, Telegraph Season II Part 2, ambassador work for GMI Cloud.
+Currently working on: Pocket Network services and quests, Telegraph Season II Part 2, ambassador work for GMI Cloud and GhostSwap.
 
 ## Results
 
