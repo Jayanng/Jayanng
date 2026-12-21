@@ -27,6 +27,7 @@ Currently working on: Pocket Network services and quests, Telegraph Season II Pa
 
 ## Writing
 
+- [Become a Pocket service provider](https://dev.to/jayanng_2c2ba6e66ded516c7/become-a-pocket-service-provider-register-your-service-on-chain-and-prove-it-live-455): register your own service on chain and prove it live, step by step.
 - [Give your AI research agent a literature search brain with Pocket](https://dev.to/jayanng_2c2ba6e66ded516c7/give-your-ai-research-agent-a-literature-search-brain-187l)
 - [Read a Pocket relay: what the response proves](https://dev.to/jayanng_2c2ba6e66ded516c7/read-a-pocket-relay-what-the-response-proves-2l14)
 - [Cross-check a Pocket relay: prove it yourself](https://dev.to/jayanng_2c2ba6e66ded516c7/cross-check-a-pocket-relay-prove-it-yourself-1ndp)
