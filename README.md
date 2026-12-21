@@ -32,7 +32,9 @@ Currently working on: Pocket Network services and quests, Telegraph Season II Pa
 - [Cross-check a Pocket relay: prove it yourself](https://dev.to/jayanng_2c2ba6e66ded516c7/cross-check-a-pocket-relay-prove-it-yourself-1ndp)
 - [Build a monitor that watches a gateway](https://dev.to/jayanng_2c2ba6e66ded516c7/build-a-monitor-that-watches-a-gateway-43nc)
 
-TypeScript · React · Node.js · Python · Rust · Bitcoin · x402 · MCP · Vercel
+## About
+
+New problem, new tools, same standard: ship it live and make it work. The builds above are where I have been, not where I stop.
 
 ## Contact
 
