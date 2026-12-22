@@ -21,17 +21,10 @@ Currently working on: Pocket Network services and quests, Telegraph Season II Pa
 ## Merged open source
 
 - [pipecat-ai/docs #1862](https://github.com/pipecat-ai/docs/pull/1862): GMI Cloud LLM community integration, in the official Pipecat docs.
+- [pipecat-ai/docs #2077](https://github.com/pipecat-ai/docs/pull/2077): GMI Cloud image generation community integration, in the official Pipecat docs.
 - [pipecat-ai/docs #1799](https://github.com/pipecat-ai/docs/pull/1799): GMI Cloud TTS community integration, in the official Pipecat docs.
 - [pokt-network/igniter #406](https://github.com/pokt-network/igniter/pull/406): import submit assigned every staked supplier instead of the agreed list, overwriting rev-share and rewards settings. Fixed with guards and a same-delegator retry path.
 - [neatlogs/neatroots #202](https://github.com/neatlogs/neatroots/pull/202): find the TOML entry however it is spelled, never read string content as a table.
-
-## Writing
-
-- [Become a Pocket service provider](https://dev.to/jayanng_2c2ba6e66ded516c7/become-a-pocket-service-provider-register-your-service-on-chain-and-prove-it-live-455): register your own service on chain and prove it live, step by step.
-- [Give your AI research agent a literature search brain with Pocket](https://dev.to/jayanng_2c2ba6e66ded516c7/give-your-ai-research-agent-a-literature-search-brain-187l)
-- [Read a Pocket relay: what the response proves](https://dev.to/jayanng_2c2ba6e66ded516c7/read-a-pocket-relay-what-the-response-proves-2l14)
-- [Cross-check a Pocket relay: prove it yourself](https://dev.to/jayanng_2c2ba6e66ded516c7/cross-check-a-pocket-relay-prove-it-yourself-1ndp)
-- [Build a monitor that watches a gateway](https://dev.to/jayanng_2c2ba6e66ded516c7/build-a-monitor-that-watches-a-gateway-43nc)
 
 ## About
 
