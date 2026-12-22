@@ -2,7 +2,6 @@
 
 I build and ship, mostly in the open. Give me a hard problem and a deadline.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jayanng--portfolio.vercel.app-000000?style=flat)](https://jayanng-portfolio.vercel.app)
 [![X](https://img.shields.io/badge/X-%40JohnsonEnyenih2-000000?style=flat&logo=x&logoColor=white)](https://x.com/JohnsonEnyenih2)
 [![Email](https://img.shields.io/badge/Email-jayanng300%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jayanng300@gmail.com)
 
