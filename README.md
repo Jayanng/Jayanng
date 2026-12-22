@@ -12,7 +12,7 @@ Currently working on: Pocket Network services and quests, Telegraph Season II Pa
 
 | | Program | Result |
 | --- | --- | --- |
-| 🥇 | OP_FREEDOM, Tachi | Won with [Ripcord](https://github.com/Jayanng/ripcord), a self-custodial Bitcoin vault wallet with a unilateral exit back to L1. Live on regtest and signet, not mainnet custody. Public announcement pending at last check. [live](https://ripcord-wallet.vercel.app) |
+| 🥇 | OP_FREEDOM Round 2, Tachi | Won with [Ripcord](https://github.com/Jayanng/ripcord), a self-custodial Bitcoin vault wallet with a unilateral exit back to L1. Live on regtest and signet, not mainnet custody. Announced by Tachi as an OP_FREEDOM Round 2 winner on 21 Dec 2026. [live](https://ripcord-wallet.vercel.app) |
 | 🥇 | OP_FREEDOM Round 1, Tachi | Won with [Sats402](https://github.com/Johnenyen/Sats402). Agents pay for live data and inference in native sats, payment is the credential, no account and no API key. [live](https://sats402.vercel.app) |
 | 🥇 | Injective Global Cup | Won with [Kickoff Protocol](https://github.com/Jayanng/scourge), an autonomous agent swarm that creates, resolves, and trades World Cup micro-markets on Injective, agents paying each other in USDC over x402. |
 | 🥇 | MIDL | Won with [Soul Hub](https://github.com/Jayanng/vibe-hub), onchain reputation on Bitcoin Layer 1. Soulbound badges tied to a Bitcoin wallet, earned from real activity, cannot be sold. |
